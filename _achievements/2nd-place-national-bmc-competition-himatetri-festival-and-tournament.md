@@ -5,4 +5,5 @@ issuer: >-
   Student Association of Agricultural Industry Technology (HIMATETRI),
   Universitas Udayana
 image: /assets/uploads/4.jpg
+order: 4
 ---
