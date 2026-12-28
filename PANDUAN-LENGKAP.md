@@ -55,7 +55,8 @@ USERNAME.github.io/
 ├── _portfolio_categories/
 ├── _expertise/
 ├── _experiences/
-├── _certificates/
+├── _certifications/
+├── _achievements/
 ├── _services/
 ├── assets/
 │   ├── css/site.css
@@ -91,8 +92,9 @@ USERNAME.github.io/
    - 03 · Portfolio Projects
    - 04 · Areas of Expertise
    - 05 · Pengalaman
-   - 06 · Sertifikat & Penghargaan
-   - 07 · Services & Collaborations
+   - 06 · Certifications
+   - 07 · Achievements
+   - 08 · Services & Collaborations
 6. Kalau muncul "File not found _data/profile.yml", file upload belum lengkap. Pastikan folder `_data` dan `profile.yml` benar-benar berada langsung di root repo.
 7. Kalau schema tidak diperbarui, periksa `.pages.yml` di branch `main`, refresh Pages CMS, atau pilih repository/branch kembali.
 
@@ -130,12 +132,13 @@ USERNAME.github.io/
 10. **View Screens** membuka gallery overlay; **Case Study** membuka halaman detail.
 11. Jika project ingin disembunyikan, ubah `published` ke `false` (catatan: halaman detail hasil build masih dapat diakses langsung lewat URL, karena field ini hanya mengatur tampil di homepage; jangan simpan proyek rahasia dalam repo publik).
 
-## I. Edit expertise, experience, certificates, services
+## I. Edit expertise, experience, certifications, achievements, services
 
 - **04 · Areas of Expertise:** New entry > judul, deskripsi, ikon, warna, urutan. Boleh lebih dari 6; grid adaptif.
 - **05 · Pengalaman:** New entry > posisi, organisasi, periode (mis. `2024 — Present`), kontribusi, link opsional, urutan.
-- **06 · Sertifikat:** New entry > judul, tahun, penerbit, deskripsi, foto sertifikat, link verifikasi. Jika link tidak ada tetapi gambar ada, icon membuka gambar.
-- **07 · Services:** New entry > judul, deskripsi, ikon, warna, link opsional, urutan.
+- **06 · Certifications:** New entry > nama sertifikasi/program, tahun, lembaga/penyelenggara, deskripsi, foto sertifikat, dan tautan verifikasi.
+- **07 · Achievements:** New entry > nama prestasi/penghargaan, tahun, penyelenggara, deskripsi, foto/piagam, dan tautan bukti atau publikasi.
+- **08 · Services:** New entry > judul, deskripsi, ikon, warna, link opsional, urutan.
 
 Jangan mengubah nama folder `_expertise`, `_services` dll tanpa update `_config.yml` dan `.pages.yml`.
 

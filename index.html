@@ -62,11 +62,20 @@ title: Home
  {% endfor %}</div></div>
 </section>
 
-<section id="certs" class="section section-pattern certs-section scroll-section"><div class="container">
- <div class="section-heading"><h2>Certifications &amp; <span class="gradient-text">achievements.</span></h2><p>{{ p.certifications_intro | escape }}</p></div>
- <div class="cert-grid">{% assign certs = site.certificates | sort: 'order' %}{% for cert in certs %}
- <article class="cert-card"><div class="cert-icon"><svg class="icon"><use href="#i-award"/></svg></div><div class="cert-info"><span class="cert-year">{{ cert.year | escape }}</span><h3>{{ cert.title | escape }}</h3><p>{{ cert.issuer | escape }}</p>{% if cert.description and cert.description != '' %}<small>{{ cert.description | escape }}</small>{% endif %}</div>
- {% if cert.proof_url and cert.proof_url != '' %}<a class="cert-open" href="{{ cert.proof_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Verify {{ cert.title | escape }}"><svg class="icon"><use href="#i-arrow"/></svg></a>{% elsif cert.image and cert.image != '' %}<a class="cert-open" href="{{ cert.image | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View certificate {{ cert.title | escape }}"><svg class="icon"><use href="#i-arrow"/></svg></a>{% endif %}
+<section id="certifications" class="section section-pattern certs-section scroll-section"><div class="container">
+ <div class="section-heading"><h2>Certifications<span class="gradient-text">.</span></h2><p>{{ p.certifications_intro | escape }}</p></div>
+ <div class="cert-grid">{% assign certifications = site.certifications | sort: 'order' %}{% for certification in certifications %}
+ <article class="cert-card"><div class="cert-icon"><svg class="icon"><use href="#i-file"/></svg></div><div class="cert-info"><span class="cert-year">{{ certification.year | escape }}</span><h3>{{ certification.title | escape }}</h3><p>{{ certification.issuer | escape }}</p>{% if certification.description and certification.description != '' %}<small>{{ certification.description | escape }}</small>{% endif %}</div>
+ {% if certification.proof_url and certification.proof_url != '' %}<a class="cert-open" href="{{ certification.proof_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Verify {{ certification.title | escape }}"><svg class="icon"><use href="#i-arrow"/></svg></a>{% elsif certification.image and certification.image != '' %}<a class="cert-open" href="{{ certification.image | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View certificate {{ certification.title | escape }}"><svg class="icon"><use href="#i-arrow"/></svg></a>{% endif %}
+ </article>
+ {% endfor %}</div></div>
+</section>
+
+<section id="achievements" class="section section-pattern certs-section scroll-section"><div class="container">
+ <div class="section-heading"><h2>Achievements<span class="gradient-text">.</span></h2><p>{{ p.achievements_intro | escape }}</p></div>
+ <div class="cert-grid">{% assign achievements = site.achievements | sort: 'order' %}{% for achievement in achievements %}
+ <article class="cert-card"><div class="cert-icon"><svg class="icon"><use href="#i-award"/></svg></div><div class="cert-info"><span class="cert-year">{{ achievement.year | escape }}</span><h3>{{ achievement.title | escape }}</h3><p>{{ achievement.issuer | escape }}</p>{% if achievement.description and achievement.description != '' %}<small>{{ achievement.description | escape }}</small>{% endif %}</div>
+ {% if achievement.proof_url and achievement.proof_url != '' %}<a class="cert-open" href="{{ achievement.proof_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="View achievement proof {{ achievement.title | escape }}"><svg class="icon"><use href="#i-arrow"/></svg></a>{% elsif achievement.image and achievement.image != '' %}<a class="cert-open" href="{{ achievement.image | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View achievement {{ achievement.title | escape }}"><svg class="icon"><use href="#i-arrow"/></svg></a>{% endif %}
  </article>
  {% endfor %}</div></div>
 </section>

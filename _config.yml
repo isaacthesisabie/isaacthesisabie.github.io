@@ -14,7 +14,9 @@ collections:
     output: false
   experiences:
     output: false
-  certificates:
+  certifications:
+    output: false
+  achievements:
     output: false
   expertise:
     output: false

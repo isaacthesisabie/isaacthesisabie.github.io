@@ -32,7 +32,8 @@ content:
       - { name: expertise_intro, label: Deskripsi Expertise, type: text }
       - { name: portfolio_intro, label: Deskripsi Portfolio, type: text }
       - { name: experience_intro, label: Deskripsi Experience, type: text }
-      - { name: certifications_intro, label: Deskripsi Sertifikat, type: text }
+      - { name: certifications_intro, label: Deskripsi Certifications, type: text }
+      - { name: achievements_intro, label: Deskripsi Achievements, type: text }
       - { name: services_intro, label: Deskripsi Services, type: text }
       - { name: contact_description, label: Deskripsi Contact, type: text }
       - { name: footer_note, label: Tagline Footer, type: string }
@@ -111,22 +112,36 @@ content:
       - { name: description, label: Kontribusi & Outcome, type: text }
       - { name: link, label: Link Pendukung (opsional), type: string }
       - { name: order, label: Urutan, type: number }
-  - name: certificates
-    label: "06 · Sertifikat & Penghargaan"
+  - name: certifications
+    label: "06 · Certifications"
     type: collection
-    path: _certificates
+    path: _certifications
     filename: "{primary}.md"
     view: { primary: title, fields: [title, year, issuer, order] }
     fields:
-      - { name: title, label: Nama Sertifikat/Penghargaan, type: string, required: true }
+      - { name: title, label: Nama Sertifikasi/Program, type: string, required: true }
       - { name: year, label: Tahun, type: string }
-      - { name: issuer, label: Penerbit/Penyelenggara, type: string }
+      - { name: issuer, label: Lembaga/Penyelenggara, type: string }
       - { name: description, label: Keterangan, type: text }
       - { name: image, label: Foto Sertifikat, type: image }
       - { name: proof_url, label: Tautan Verifikasi, type: string }
       - { name: order, label: Urutan, type: number }
+  - name: achievements
+    label: "07 · Achievements"
+    type: collection
+    path: _achievements
+    filename: "{primary}.md"
+    view: { primary: title, fields: [title, year, issuer, order] }
+    fields:
+      - { name: title, label: Nama Prestasi/Penghargaan, type: string, required: true }
+      - { name: year, label: Tahun, type: string }
+      - { name: issuer, label: Penyelenggara/Pemberi Penghargaan, type: string }
+      - { name: description, label: Keterangan, type: text }
+      - { name: image, label: Foto/Piagam Penghargaan, type: image }
+      - { name: proof_url, label: Tautan Bukti/Publikasi, type: string }
+      - { name: order, label: Urutan, type: number }
   - name: services
-    label: "07 · Services & Collaborations"
+    label: "08 · Services & Collaborations"
     type: collection
     path: _services
     filename: "{primary}.md"
